@@ -111,8 +111,7 @@ separate products by design.
 
 ### 2.7 Architecture diagrams
 
-Diagrams in sections 1.4, 2.4 and 2.6 are drawn from the code. A fuller
-software architecture diagram and a generic example deployment are in
+A fuller software architecture diagram and a generic example deployment are in
 [`docs/reference/Architecture_Diagrams.md`](../reference/Architecture_Diagrams.md);
 the entity relationship diagram is generated and lives in
 [`docs/reference/ERD.md`](../reference/ERD.md) (section 6.3). The capstone paper's
