@@ -56,6 +56,6 @@ Give them: the page address, the time, what you did, and the exact message on
 screen.
 
 If your administrator cannot resolve it, they can contact one of the people who
-built PinPoint and its installer: **Lorraine, Rafael or Elle**. Their time is
+built PinPoint and its installer: **Lorraine, Rafael or Karell**. Their time is
 limited while they are on on-the-job training (OJT), so expect delays. Personal
 contact details are not published in this manual.
